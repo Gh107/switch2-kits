@@ -1,0 +1,88 @@
+title_id	name	result	donors	builds	shaders	left out
+0400000000010000	Super Mario Odyssey - Nintendo Switch 2 Edition	made	BananaNative	1.4.1	tables of BananaNative	core_mask (not read by Core); patches.py of BananaNative; patches.py of nxnative
+040000B0196AA000	Red Dead Redemption: Nintendo Switch 2 Edition	made	BananaNative	v458752	tables of BananaNative	core_mask (not read by Core); dlss_standin (not read by Core)
+04000470212CE000	Kunitsu-Gami: Path of the Goddess	made	nxnative	4.1.0	recording of nxnative	
+0400101024F7A000	Resident Evil 7 Biohazard Gold Edition	made	nxnative	?	recording of nxnative	
+040012F028BC2000	The Witcher 3: Wild Hunt — Nintendo Switch 2 Edition	made	nxnative	5.01	recording of nxnative	
+040013C00E930000	Hollow Knight: Silksong – Nintendo Switch 2 Edition	made	BananaNative, nxnative	1.0.30000	recording of nxnative	
+040015100B514001	Super Mario Bros. Wonder - Nintendo Switch 2 Edition	made	BananaNative	1.2.1	tables of BananaNative	fps_decouple (signed kits only); patches.py of BananaNative; patches.py of asterwake; romfs_program_file (not read by Core)
+0400152000022000	Mario Kart 8 Deluxe	made	BananaNative, nxnative	4.0.1	recording of nxnative	
+040019A01E2F2001	Metroid Prime 4: Beyond – Nintendo Switch 2 Edition	made	nxnative	1.1.0	recording of nxnative	
+040023502410A000	Cronos: The New Dawn	made	BananaNative	?	recording of BananaNative	
+0400245021D2C000	Yoshi and the Mysterious Book	made	BananaNative	1.0.2	tables of BananaNative	ue_set (not read by Core)
+0400303021AAC000	DELTARUNE	made	nxnative	v655360	none	
+040032B023CA4000	Orbitals	made	BananaNative	1.1.2.0	tables of BananaNative	occlusion_stop (not read by Core); place_coalesce_pct (not read by Core); turnip_env (not read by Core); ue_lod_scale (not read by Core); ue_set (not read by Core); vrs_passes (not read by Core)
+0400341027E14000	Stellar Blade Complete Edition	made	BananaNative, nxnative	1.0.0	recording of nxnative	
+0400380020056000	Splatoon Raiders	made	BananaNative	v65536	tables of BananaNative	fps_decouple (signed kits only)
+04003F40232DE000	Hyrule Warriors: Age of Imprisonment	made	BananaNative	v196608	tables of BananaNative	
+04003FB022F4E000	RAIDOU Remastered: The Mystery of the Soulless Army	made	nxnative	1.11	recording of nxnative	
+0400410024C4E000	High On Life 2	made	nxnative	1.0.9	recording of nxnative	
+040041E0212AE000		kept: a kit made by hand exists				
+0400453019AA8001	Xenoblade Chronicles X: Definitive Edition - Nintendo Switch 2 Edition	made	BananaNative	2.0.0	tables of BananaNative	acquire_wait (not read by Core); fps_own (not read by Core); fps_vmode (not read by Core); patches.py of BananaNative; window_row (not read by Core); window_scene (not read by Core)
+0400486024DEC000		kept: a kit made by hand exists				
+04004D300C5AE001	Kirby and the Forgotten Land - Nintendo Switch 2 Edition	made	BananaNative, nxnative	1.1.0	tables of BananaNative	patches.py of BananaNative; patches.py of asterwake
+040055202608A000	Back to the Dawn	made	BananaNative	V2.0.0.33-RC	recording of BananaNative	
+04005550254B8000	FATAL FRAME II: Crimson Butterfly REMAKE	made	BananaNative	1.04.00	recording of BananaNative	
+0400569027BF4000	Resident Evil 4	made	BananaNative	v131072	tables of BananaNative	
+040057C02159A000	Nintendo Switch 2 Welcome Tour	made	BananaNative, nxnative	v262144	tables of BananaNative	
+0400617024E42000	DYNASTY WARRIORS: ORIGINS	made	nxnative	1.0.6	none	fps_max (not read by Core)
+040062C02722A000	Super Meat Boy 3D	made	nxnative	1.5.3	recording of nxnative	
+04006CC0223D2000	HITMAN World of Assassination	made	nxnative	1.0.12	recording of nxnative	
+04006E001823C001	Sonic Racing: CrossWorlds Nintendo Switch 2 Edition	made	nxnative	2.01	recording of nxnative	
+04006F8002326000	Animal Crossing: New Horizons – Nintendo Switch 2 Edition	made	BananaNative, nxnative	3.0.3	recording of nxnative	
+04006FD0080B2001	Overcooked! 2 - Nintendo Switch 2 Edition	made	BananaNative, nxnative	1.0.19	tables of BananaNative	core_mask (not read by Core)
+040074A01BF12000	Donkey Kong Bananza	made	BananaNative	v458752	tables of BananaNative	aspect (signed kits only); drs_ctl (signed kits only); fastboot_env (signed kits only); fps_decouple (signed kits only); patches.py of BananaNative; patches.py of asterwake; vk_depth_copy (not read by Core); window_fn (signed kits only)
+040074F013262001	Xenoblade Chronicles 3 - Nintendo Switch 2 Edition	made	BananaNative	3.0.0	tables of BananaNative	aspect (signed kits only); core_mask (not read by Core); dlss_input_range (not read by Core); dlss_standin (not read by Core); fg_mv (not read by Core); fg_ui_alpha (not read by Core); fg_ui_src (not read by Core); languages (not read by Core); low_ram_addr_noplace (not read by Core); patches.py of BananaNative; tiled_wb_target (not read by Core); window_table (not read by Core); xfb_gs (not read by Core)
+040077201BE50000	Kirby Air Riders	made	BananaNative, nxnative	1.3.3	tables of BananaNative	patches.py of asterwake
+040078001CCF6000	STREET FIGHTER 6	made	nxnative	1.0.17	recording of nxnative	
+04007EF00011E001	The Legend of Zelda: Breath of the Wild – Nintendo Switch 2 Edition	made	nxnative	1.9.0	recording of nxnative	
+04007EF01F8AE000	Fire Emblem Fortune's Weave	made	BananaNative	v131072	tables of BananaNative	av1_decoder (not read by Core); cheats (signed kits only); dlss_standin (not read by Core); fg_feature (not read by Core); fg_mv (not read by Core); fg_tune (not read by Core); fg_ui_layer (not read by Core); fg_ui_pre (not read by Core); low_ram_app_pool_mb (not read by Core); low_ram_img_cache_max_mb (not read by Core); low_ram_place_part_mb (not read by Core); patches.py of BananaNative; patches.py of asterwake; patches.py of nxnative; render_cfg (not read by Core); render_quality (not read by Core); rt_pool (not read by Core); shape_table (not read by Core); variant (signed kits only)
+04008150213A2000	Assassin's Creed Shadows	made	BananaNative	1.0.21	recording of BananaNative	
+0400839022642001	Harvest Moon: Echoes of Teradea – Nintendo Switch 2 Edition	made	nxnative	1.1.0	none	
+04008A90274EC000	Minecraft: Nintendo Switch 2 Edition	made	BananaNative	26.60	recording of BananaNative	
+04008BE0262BC000	FINAL FANTASY VII REBIRTH	made	nxnative	1.0.3	recording of nxnative	
+04008C6024BB4000	The Elder Scrolls V: Skyrim Anniversary Edition	made	nxnative	1.7.86.0	recording of nxnative	patches.py of nxnative
+04008E001F098000	Nintendo Switch Sports Resort	made	BananaNative	?	tables of BananaNative	fps_decouple (signed kits only)
+040091C0232EE000	Persona 3 Reload (Nintendo Switch 2)	made	BananaNative	v262144	tables of BananaNative	patches.py of BananaNative
+0400921025B32000	Sonic Frontiers Definitive Edition	made	BananaNative	1.0.0	tables of BananaNative	
+04009360204A8000	Wo Long Fallen Dynasty Complete Edition	made	nxnative	1.0.1	none	
+040093D0233B0000	FINAL FANTASY VII REMAKE INTERGRADE	made	nxnative	1.0.1	recording of nxnative	
+040094B02455C000	MOUSE: P.I. For Hire	made	BananaNative	1.2.2	recording of BananaNative	
+04009570209F8000	Hogwarts Legacy (Nintendo Switch 2)	made	BananaNative, nxnative	v0	recording of nxnative	
+0400965017338001	Super Mario Party Jamboree - Nintendo Switch 2 Edition + Jamboree TV	made	BananaNative, nxnative	2.3.0	tables of BananaNative	core_mask (not read by Core)
+040097F018538001	DAVE THE DIVER – Nintendo Switch 2 Edition	made	nxnative	v1.0.5.1111	recording of nxnative	
+0400984020BE8000	eFootball Kick-Off!	made	nxnative	v0	recording of nxnative	
+04009B802881A000	Mewgenics	made	BananaNative	1.1.21220	tables of BananaNative	core_mask (not read by Core); guest_vk (not read by Core); patches.py of BananaNative; touch_mouse (not read by Core); touch_panel (not read by Core)
+0400A00019DE0000	Hades II – Nintendo Switch 2 Edition	made	BananaNative	1.0.132876	recording of BananaNative	
+0400A3A01EE4C000	Pokemon Pokopia	made	BananaNative, nxnative	v655360, 3.0.0	tables of BananaNative	aspect (signed kits only); link_play (not read by Core); low_ram_place_part_mb (not read by Core); mods (not read by Core); patches.py of BananaNative; patches.py of asterwake; res_choice (not read by Core); res_levels (not read by Core); time_of_day (not read by Core); variant (signed kits only)
+0400A3D008C5C000	Pokémon Scarlet – Nintendo Switch 2 Edition	made	nxnative	4.0.0	recording of nxnative	
+0400A58024718000	Resident Evil Requiem	made	nxnative	?	recording of nxnative	
+0400A71024D16000	The Elder Scrolls IV: Oblivion Remastered	made	nxnative	0.1	recording of nxnative	
+0400B3E026C64000	SnowRunner	made	nxnative	1.45.1	recording of nxnative	
+0400B6302227E000	The Adventures of Elliot: The Millennium Tales	made	nxnative	v196608	recording of nxnative	
+0400B78024F7E000	Resident Evil Village Gold Edition	made	BananaNative	1.1.0	recording of BananaNative	
+0400B7A02454A000	Fallout 4 Anniversary Edition	made	nxnative	1.11.290.0	recording of nxnative	
+0400B7C00933A000	Pikmin 4 – Nintendo Switch 2 Edition	made	nxnative	2.0.0	recording of nxnative	fps_max (not read by Core)
+0400BBB020FF0000	Yakuza 0 Director's Cut	made	nxnative	1.15	recording of nxnative	
+0400C3F00006E000	Mario Kart World	made	BananaNative	1.8.0, 1.9.0	tables of BananaNative	aspect (signed kits only); build v0 v0 (label in use); fps_steps (signed kits only); patches.py of BananaNative; patches.py of asterwake; patches.py of nxnative; vk_depth_copy (not read by Core)
+0400C3F0272EE000	Starsand Island	made	nxnative	1.0.0.15234.219951	recording of nxnative	
+0400C460219B2000	EA SPORTS FC 26	made	nxnative	1.8b.4f9d	recording of nxnative	mem_39bit (not read by Core)
+0400C76024710000	PRAGMATA	made	BananaNative	v196608	tables of BananaNative	
+0400CA902660C000	Devil May Cry 5	made	nxnative	1.1.0	recording of nxnative	
+0400CE0025D42000	EA SPORTS FC 27	made	nxnative	1.8f.d0b6	recording of nxnative	
+0400D1D02399A000	The Duskbloods Network Test	made	BananaNative	0.900.0	tables of BananaNative	bcat_seed (not read by Core); core_mask (not read by Core); online_hosts (not read by Core)
+0400D1E0237CC000	MONSTER HUNTER STORIES 3: TWISTED REFLECTION	made	BananaNative	1.1.10	recording of BananaNative	
+0400D4201C6EA000	Mario Tennis Fever	made	BananaNative	v327680	tables of BananaNative	aspect (signed kits only); fps_half_draw (not read by Core); nro_build (not read by Core); patches.py of BananaNative; patches.py of asterwake
+0400DC401FCE6000	Bravely Default Flying Fairy HD Remaster	made	nxnative	?	recording of nxnative	
+0400DCD01F306000	Mina the Hollower – Nintendo Switch 2 Edition	made	nxnative	1.0.5	recording of nxnative	
+0400DDB020648000	Cyberpunk 2077	made	nxnative	v262144	recording of nxnative	patches.py of nxnative
+0400E88025B1A000	Star Fox	made	BananaNative, nxnative	v131072	tables of BananaNative	display_tiers (not read by Core); dlss_standin (not read by Core)
+0400E95004038001	Xenoblade Chronicles 2 - Nintendo Switch 2 Edition	made	BananaNative	?	tables of BananaNative	aspect (signed kits only); core_mask (not read by Core); dlss_input_range (not read by Core); dlss_standin (not read by Core); low_ram_addr_noplace (not read by Core); patches.py of BananaNative
+0400F0E024D46000	Lies of P: Complete Edition	made	BananaNative	1.13.0	recording of BananaNative	
+0400F2C0115B6001	The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition	made	BananaNative	1.4.3	tables of BananaNative	
+0400F43008C44001	Pokémon Legends: Z-A – Nintendo Switch 2 Edition	made	nxnative	2.0.2	recording of nxnative	
+0400F5802371E000	ELDEN RING Tarnished Edition	made	BananaNative	1.0.1	tables of BananaNative	core_mask (not read by Core); dlss_input_range (not read by Core); vrs_passes (not read by Core)
+0400F65024266000	Yakuza Kiwami	made	nxnative	2.12	recording of nxnative	
+0400FD8022DAA000	Super Mario Galaxy 2 – Nintendo Switch 2 Edition	made	BananaNative	1.4.0	recording of BananaNative	
+0400FED0215A4000	Star Wars Outlaws	made	BananaNative	1.0.6	recording of BananaNative	
+0400FF500E34A001	Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition	made	nxnative	2.0.0	none	
